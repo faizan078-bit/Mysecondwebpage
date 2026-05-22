@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+</head>
+<title>about FE </title>
+</head>
+<body>
+    <h3>My Name is "Faizan"</h3>
+    <h1 Style="colour: red;">How is your Front-end class journey going</h1>
+</p>decribe the class in 4 sentence &hearts;&#128151; </p>
+</body>
